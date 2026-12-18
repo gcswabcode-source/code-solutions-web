@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Solutions — Professional Web Design & Development Company</title>
+  <meta name="description" content="Code Solutions designs and develops fast, beautiful, results-driven websites, e-commerce stores, web apps and digital experiences for businesses worldwide.">
+  <meta property="og:title" content="Code Solutions — Professional Web Design & Development">
+  <meta property="og:description" content="We build websites that grow your business. Design, development, e-commerce, SEO and more.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ======================= HEADER ======================= -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo" aria-label="Code Solutions — Home">
+        <img src="assets/logo-mark.png" alt="Code Solutions logo" class="logo__mark">
+        <span class="logo__text">Code Solutions</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="#home" class="nav__link active">Home</a>
+        <a href="#services" class="nav__link">Services</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#process" class="nav__link">Process</a>
+        <a href="#work" class="nav__link">Work</a>
+        <a href="#contact" class="nav__link">Contact</a>
+        <a href="#contact" class="btn btn--primary btn--sm nav__cta">Get a Free Quote</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ======================= HERO ======================= -->
+  <section class="hero" id="home">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="blob blob--1"></div>
+      <div class="blob blob--2"></div>
+      <div class="blob blob--3"></div>
+      <div class="hero__grid"></div>
+    </div>
+
+    <div class="container hero__inner">
+      <div class="hero__content reveal">
+        <p class="hero__badge"><span class="dot"></span> Trusted Web Design &amp; Development Studio</p>
+        <h1 class="hero__title">We Build Websites That <span class="gradient-text">Grow Your Business</span></h1>
+        <p class="hero__subtitle">
+          Code Solutions crafts stunning, high-performance digital experiences —
+          from brand-new websites and online stores to custom web applications.
+          Beautiful design, clean code, measurable results.
+        </p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary btn--lg">Start Your Project <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a href="#work" class="btn btn--ghost btn--lg">View Our Work</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat"><strong><span class="counter" data-target="150">0</span>+</strong><span>Projects Delivered</span></div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat"><strong><span class="counter" data-target="98">0</span>%</strong><span>Client Satisfaction</span></div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat"><strong><span class="counter" data-target="8">0</span>+</strong><span>Years Experience</span></div>
+        </div>
+      </div>
+
+      <div class="hero__visual reveal delay-2" aria-hidden="true">
+        <div class="mockup">
+          <div class="mockup__bar">
+            <span class="mockup__dot" style="background:#ff5f57"></span>
+            <span class="mockup__dot" style="background:#febc2e"></span>
+            <span class="mockup__dot" style="background:#28c840"></span>
+            <span class="mockup__url">codesolutions.com</span>
+          </div>
+          <div class="mockup__body">
+            <div class="mockup__hero">
+              <div class="mockup__line w60"></div>
+              <div class="mockup__line w40"></div>
+              <div class="mockup__btn"></div>
+            </div>
+            <div class="mockup__cards">
+              <div class="mockup__card"><div class="mockup__icon i1"></div><div class="mockup__line w80"></div><div class="mockup__line w60"></div></div>
+              <div class="mockup__card"><div class="mockup__icon i2"></div><div class="mockup__line w80"></div><div class="mockup__line w60"></div></div>
+              <div class="mockup__card"><div class="mockup__icon i3"></div><div class="mockup__line w80"></div><div class="mockup__line w60"></div></div>
+            </div>
+            <div class="mockup__chart">
+              <span style="height:38%"></span><span style="height:62%"></span><span style="height:45%"></span>
+              <span style="height:80%"></span><span style="height:58%"></span><span style="height:92%"></span>
+              <span style="height:70%"></span>
+            </div>
+          </div>
+        </div>
+        <div class="float-card float-card--1">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div><strong>Project Launched</strong><small>On time &amp; on budget</small></div>
+        </div>
+        <div class="float-card float-card--2">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M13 2L4.09 12.69a1 1 0 0 0 .77 1.64H11l-1 7.31a.5.5 0 0 0 .9.4l9.13-10.69a1 1 0 0 0-.77-1.64H13l1-7.31a.5.5 0 0 0-.9-.4z" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <div><strong>99 PageSpeed</strong><small>Blazing fast sites</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= TECH STRIP ======================= -->
+  <section class="tech" aria-label="Technologies we work with">
+    <div class="tech__track">
+      <div class="tech__group">
+        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Next.js</span>
+        <span>Node.js</span><span>WordPress</span><span>Shopify</span><span>PHP</span><span>Tailwind CSS</span>
+        <span>MySQL</span><span>Figma</span><span>SEO</span><span>Python</span>
+      </div>
+      <div class="tech__group" aria-hidden="true">
+        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Next.js</span>
+        <span>Node.js</span><span>WordPress</span><span>Shopify</span><span>PHP</span><span>Tailwind CSS</span>
+        <span>MySQL</span><span>Figma</span><span>SEO</span><span>Python</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= SERVICES ======================= -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow">What We Do</p>
+        <h2 class="section__title">Complete Digital Solutions<br>For <span class="gradient-text">Your Business</span></h2>
+        <p class="section__sub">Everything you need to build, launch, and grow your online presence — under one roof.</p>
+      </div>
+
+      <div class="services__grid">
+        <article class="service-card reveal">
+          <div class="service-card__icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 9h18M8 21h8M12 18v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Web Design</h3>
+          <p>Stunning, user-focused interfaces that capture your brand and turn visitors into loyal customers.</p>
+          <a href="#contact" class="service-card__link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </article>
+
+        <article class="service-card reveal delay-1">
+          <div class="service-card__icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 4l-4 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Web Development</h3>
+          <p>Fast, secure and scalable websites &amp; web applications built with modern, proven technologies.</p>
+          <a href="#contact" class="service-card__link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </article>
+
+        <article class="service-card reveal delay-2">
+          <div class="service-card__icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M6 6h15l-1.5 8.5a2 2 0 0 1-2 1.5H9a2 2 0 0 1-2-1.6L5.2 4.5A1 1 0 0 0 4.2 4H2.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="20" r="1.4" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+          <h3>E-Commerce Stores</h3>
+          <p>Online stores designed to sell — seamless checkout, secure payments, and smart inventory tools.</p>
+          <a href="#contact" class="service-card__link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </article>
+
+        <article class="service-card reveal delay-1">
+          <div class="service-card__icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="7" y="2.5" width="10" height="19" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M11 18.5h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3>App Development</h3>
+          <p>We build mobile apps for Android and iOS — simple to use, fast, and made to fit your business needs.</p>
+          <a href="#contact" class="service-card__link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </article>
+
+        <article class="service-card reveal delay-2">
+          <div class="service-card__icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M13 2L4.09 12.69a1 1 0 0 0 .77 1.64H11l-1 7.31a.5.5 0 0 0 .9.4l9.13-10.69a1 1 0 0 0-.77-1.64H13l1-7.31a.5.5 0 0 0-.9-.4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Google Apps Script</h3>
+          <p>Smart automations for Google Sheets, Docs, Forms &amp; Gmail that save your team time every single day.</p>
+          <a href="#contact" class="service-card__link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ABOUT / WHY US ======================= -->
+  <section class="section about" id="about">
+    <div class="container about__inner">
+      <div class="about__visual reveal">
+        <div class="about__img-wrap">
+          <img src="images/team.jpg" alt="The Code Solutions team collaborating in the office" class="about__img" loading="lazy">
+          <div class="about__experience">
+            <strong>8+</strong>
+            <span>Years of<br>Excellence</span>
+          </div>
+        </div>
+        <div class="about__shape" aria-hidden="true"></div>
+      </div>
+
+      <div class="about__content reveal delay-1">
+        <p class="eyebrow">Why Choose Us</p>
+        <h2 class="section__title">Your Vision, Engineered<br>With <span class="gradient-text">Precision &amp; Care</span></h2>
+        <p class="about__text">
+          We build websites, apps, and Google tools for your business. We explain every step in
+          simple words, so you always know what is happening. Our work is clean, fast, and made
+          to help your business grow online.
+        </p>
+        <ul class="about__list">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="url(#ck1)"/><path d="M17 8.5l-6.2 6.5L7 11.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="ck1" x1="1" y1="1" x2="23" y2="23"><stop stop-color="#5B2FD1"/><stop offset="1" stop-color="#2ED3C8"/></linearGradient></defs></svg> Custom design made for your business — never a copy-paste template</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="url(#ck2)"/><path d="M17 8.5l-6.2 6.5L7 11.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="ck2" x1="1" y1="1" x2="23" y2="23"><stop stop-color="#5B2FD1"/><stop offset="1" stop-color="#2ED3C8"/></linearGradient></defs></svg> Fast websites that work well on all phones and computers</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="url(#ck3)"/><path d="M17 8.5l-6.2 6.5L7 11.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="ck3" x1="1" y1="1" x2="23" y2="23"><stop stop-color="#5B2FD1"/><stop offset="1" stop-color="#2ED3C8"/></linearGradient></defs></svg> Clear price given before we start — no hidden charges</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="url(#ck4)"/><path d="M17 8.5l-6.2 6.5L7 11.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="ck4" x1="1" y1="1" x2="23" y2="23"><stop stop-color="#5B2FD1"/><stop offset="1" stop-color="#2ED3C8"/></linearGradient></defs></svg> Free support after launch — we are here to help you anytime</li>
+        </ul>
+        <a href="#contact" class="btn btn--primary">Let's Work Together <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= PROCESS ======================= -->
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow">How We Work</p>
+        <h2 class="section__title">A Simple, Proven <span class="gradient-text">Process</span></h2>
+        <p class="section__sub">Clear communication and predictable milestones from day one to launch day.</p>
+      </div>
+
+      <div class="process__grid">
+        <div class="process-step reveal">
+          <div class="process-step__num">01</div>
+          <h3>Discover</h3>
+          <p>We dive deep into your goals, audience, and competitors to define a crystal-clear project strategy.</p>
+        </div>
+        <div class="process-step reveal delay-1">
+          <div class="process-step__num">02</div>
+          <h3>Design</h3>
+          <p>Wireframes and pixel-perfect UI designs — refined together with you until every detail feels right.</p>
+        </div>
+        <div class="process-step reveal delay-2">
+          <div class="process-step__num">03</div>
+          <h3>Develop</h3>
+          <p>Clean, scalable code and rigorous testing across all devices, browsers, and screen sizes.</p>
+        </div>
+        <div class="process-step reveal delay-3">
+          <div class="process-step__num">04</div>
+          <h3>Launch &amp; Support</h3>
+          <p>Smooth deployment, performance monitoring, and ongoing care to keep your site thriving.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= WORK / PORTFOLIO ======================= -->
+  <section class="section work" id="work">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow">Our Work</p>
+        <h2 class="section__title">Projects We're <span class="gradient-text">Proud Of</span></h2>
+        <p class="section__sub">A glimpse of the digital products we've designed and built for our clients.</p>
+      </div>
+
+      <div class="work__grid">
+        <article class="work-card reveal">
+          <div class="work-card__preview preview--shop">
+            <div class="browser">
+              <div class="browser__bar"><span></span><span></span><span></span></div>
+              <div class="browser__content">
+                <div class="shop-ui">
+                  <div class="shop-ui__nav"></div>
+                  <div class="shop-ui__hero"></div>
+                  <div class="shop-ui__row"><i></i><i></i><i></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="work-card__body">
+            <p class="work-card__tag">E-Commerce · React · Node.js</p>
+            <h3>FreshCart — Online Grocery Store</h3>
+            <p>A full-featured online store with smart search, live order tracking, and a 42% boost in conversions.</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal delay-1">
+          <div class="work-card__preview preview--health">
+            <div class="browser">
+              <div class="browser__bar"><span></span><span></span><span></span></div>
+              <div class="browser__content">
+                <div class="health-ui">
+                  <div class="health-ui__side"></div>
+                  <div class="health-ui__main">
+                    <div class="health-ui__banner"></div>
+                    <div class="health-ui__row"><i></i><i></i></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="work-card__body">
+            <p class="work-card__tag">Healthcare · WordPress · SEO</p>
+            <h3>MediCare+ — Clinic Website</h3>
+            <p>A warm, trustworthy clinic website with online appointment booking — 3× more patient enquiries.</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal delay-2">
+          <div class="work-card__preview preview--estate">
+            <div class="browser">
+              <div class="browser__bar"><span></span><span></span><span></span></div>
+              <div class="browser__content">
+                <div class="estate-ui">
+                  <div class="estate-ui__hero"></div>
+                  <div class="estate-ui__row"><i></i><i></i><i></i><i></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="work-card__body">
+            <p class="work-card__tag">Real Estate · Next.js · Maps API</p>
+            <h3>UrbanNest — Real Estate Portal</h3>
+            <p>Map-based property search with virtual tours and lead capture that doubled qualified enquiries.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= GITHUB (LIVE DATA) ======================= -->
+  <section class="section github" id="github">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow">Live From GitHub</p>
+        <h2 class="section__title">Real Code, Real Projects —<br>Live From <span class="gradient-text">GitHub</span></h2>
+        <p class="section__sub">This section shows real data from our GitHub profile — updated automatically.</p>
+      </div>
+
+      <div class="github__profile reveal">
+        <img src="" alt="GitHub profile photo" class="github__avatar" id="ghAvatar" hidden>
+        <div class="github__profile-info">
+          <h3 id="ghName">gcswabcode</h3>
+          <p id="ghBio">Loading real data from GitHub…</p>
+        </div>
+        <a href="https://github.com/gcswabcode" target="_blank" rel="noopener" class="btn btn--primary btn--sm">View GitHub Profile</a>
+      </div>
+
+      <div class="github__stats reveal">
+        <div class="gh-stat"><strong id="ghRepos">—</strong><span>Public Repos</span></div>
+        <div class="gh-stat"><strong id="ghStars">—</strong><span>Total Stars</span></div>
+        <div class="gh-stat"><strong id="ghFollowers">—</strong><span>Followers</span></div>
+        <div class="gh-stat"><strong id="ghFollowing">—</strong><span>Following</span></div>
+      </div>
+
+      <div class="github__repos" id="ghReposGrid">
+        <p class="github__loading" id="ghLoading">Loading real projects from GitHub…</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= TESTIMONIALS ======================= -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow">Client Love</p>
+        <h2 class="section__title">What Our Clients <span class="gradient-text">Say</span></h2>
+      </div>
+
+      <div class="testimonials__grid">
+        <figure class="testimonial reveal">
+          <div class="testimonial__stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>"Code Solutions transformed our outdated site into a stunning, fast platform. Online sales jumped 40% within three months. Absolutely worth every rupee."</blockquote>
+          <figcaption>
+            <span class="testimonial__avatar" style="background:linear-gradient(135deg,#5B2FD1,#2472D4)">RK</span>
+            <div><strong>Ravi Kumar</strong><small>Founder, FreshCart</small></div>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial reveal delay-1">
+          <div class="testimonial__stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>"Professional, creative, and incredibly responsive. They understood our vision perfectly and delivered a clinic website our patients genuinely love using."</blockquote>
+          <figcaption>
+            <span class="testimonial__avatar" style="background:linear-gradient(135deg,#2472D4,#2ED3C8)">SD</span>
+            <div><strong>Dr. Sneha Desai</strong><small>Director, MediCare+</small></div>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial reveal delay-2">
+          <div class="testimonial__stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>"The best web team we've worked with. Clear communication, on-time delivery, and the support after launch has been outstanding. Highly recommended!"</blockquote>
+          <figcaption>
+            <span class="testimonial__avatar" style="background:linear-gradient(135deg,#2ED3C8,#5B2FD1)">AM</span>
+            <div><strong>Arjun Mehta</strong><small>CEO, UrbanNest Realty</small></div>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CTA BAND ======================= -->
+  <section class="cta-band">
+    <div class="container cta-band__inner reveal">
+      <h2>Ready to Start Your Project?</h2>
+      <p>Let's turn your idea into a powerful digital experience. Get a free consultation and quote today.</p>
+      <div class="cta-band__actions">
+        <a href="#contact" class="btn btn--white btn--lg">Get a Free Quote</a>
+        <a href="tel:+919876543210" class="btn btn--outline-white btn--lg">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.9.6 2.9.8a2 2 0 0 1 1.6 2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          Call Us Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CONTACT ======================= -->
+  <section class="section contact" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__content reveal">
+        <p class="eyebrow">Get In Touch</p>
+        <h2 class="section__title">Let's Build Something<br><span class="gradient-text">Great Together</span></h2>
+        <p class="section__sub contact__sub">Tell us about your project and we'll get back to you within 24 hours with a free, no-obligation quote.</p>
+
+        <div class="contact__info">
+          <a href="mailto:gcswabcode@gmail.com" class="contact__item">
+            <div class="contact__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M3 6.5l9 6.5 9-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div><small>Email Us</small><strong>gcswabcode@gmail.com</strong></div>
+          </a>
+          <a href="tel:+919876543210" class="contact__item">
+            <div class="contact__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.9.6 2.9.8a2 2 0 0 1 1.6 2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+            <div><small>Call Us</small><strong>+91 98765 43210</strong></div>
+          </a>
+          <div class="contact__item">
+            <div class="contact__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.8" stroke="currentColor" stroke-width="1.8"/></svg></div>
+            <div><small>Visit Us</small><strong>Tirupati, Andhra Pradesh, India</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form reveal delay-1" id="contactForm" novalidate>
+        <h3 class="contact-form__title">Send Us a Message</h3>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 00000 00000">
+          </div>
+          <div class="form-field">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service">
+              <option value="">Select a service</option>
+              <option>Web Design</option>
+              <option>Web Development</option>
+              <option>E-Commerce Store</option>
+              <option>SEO &amp; Marketing</option>
+              <option>Mobile App</option>
+              <option>UI/UX &amp; Branding</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send Message <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <p class="form-success" id="formSuccess" hidden>✅ Thank you! Your message has been sent — we'll get back to you within 24 hours.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#home" class="footer__logo" aria-label="Code Solutions — Home">
+          <img src="assets/logo-dark.png" alt="Code Solutions logo">
+        </a>
+        <p>We design and develop beautiful, high-performing websites and digital products that help businesses grow online.</p>
+        <div class="footer__social">
+          <a href="https://github.com/gcswabcode" target="_blank" rel="noopener" aria-label="GitHub"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49l-.01-1.9c-2.78.62-3.37-1.21-3.37-1.21-.46-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05a9.34 9.34 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.8-4.58 5.05.36.32.68.94.68 1.9l-.01 2.82c0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2z"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.5l.5-3h-3v-2c0-.6.4-1 1-1z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 8.5H3.7V21h2.8V8.5zM5.1 7.2a1.7 1.7 0 1 0 0-3.4 1.7 1.7 0 0 0 0 3.4zM21 21h-2.8v-6.5c0-1.7-.6-2.8-2-2.8-1.1 0-1.7.7-2 1.4-.1.3-.1.7-.1 1.1V21H11s.1-11.4 0-12.5h2.8v1.9c.4-.6 1.1-1.6 2.9-1.6 2.1 0 3.7 1.4 3.7 4.4V21z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22.5 7.2a2.8 2.8 0 0 0-1.9-2C18.9 4.8 12 4.8 12 4.8s-6.9 0-8.6.4a2.8 2.8 0 0 0-1.9 2C1 8.9 1 12 1 12s0 3.1.5 4.8c.3 1 1 1.7 1.9 2 1.7.4 8.6.4 8.6.4s6.9 0 8.6-.4c.9-.2 1.6-1 1.9-2 .5-1.7.5-4.8.5-4.8s0-3.1-.5-4.8zM9.8 15.4V8.6l5.8 3.4-5.8 3.4z"/></svg></a>
+        </div>
+      </div>
+
+      <nav class="footer__col" aria-label="Services links">
+        <h4>Services</h4>
+        <a href="#services">Web Design</a>
+        <a href="#services">Web Development</a>
+        <a href="#services">E-Commerce</a>
+        <a href="#services">SEO &amp; Marketing</a>
+        <a href="#services">Mobile Apps</a>
+      </nav>
+
+      <nav class="footer__col" aria-label="Company links">
+        <h4>Company</h4>
+        <a href="#about">About Us</a>
+        <a href="#process">Our Process</a>
+        <a href="#work">Portfolio</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer__col">
+        <h4>Get In Touch</h4>
+        <p class="footer__contact-line">📍 Tirupati, Andhra Pradesh, India</p>
+        <a href="mailto:gcswabcode@gmail.com">✉️ gcswabcode@gmail.com</a>
+        <a href="tel:+919876543210">📞 +91 98765 43210</a>
+        <p class="footer__contact-line">🕘 Mon – Sat: 9:00 AM – 7:00 PM</p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© <span id="year">2026</span> Code Solutions. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
